@@ -1,0 +1,263 @@
+[gd_scene format=3 uid="uid://gmrl7jb56blp"]
+
+[ext_resource type="Script" uid="uid://cfq8kxci0rhkl" path="res://inimigo_2.gd" id="1_nqu2c"]
+
+[ext_resource type="Texture2D" uid="uid://cyf3cckbjgjri" path="res://Pirate Bomb/3-Enemy-Cucumber/2-Run/1.png" id="2_d8o86"]
+
+[ext_resource type="Texture2D" uid="uid://bi8skt7uknhi4" path="res://Pirate Bomb/3-Enemy-Cucumber/2-Run/2.png" id="3_r8cg3"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/3-Enemy-Cucumber/2-Run/2.png" id="4_mk5b7"]
+
+[ext_resource type="Texture2D" uid="uid://cw8wlo2pkeeex" path="res://Pirate Bomb/3-Enemy-Cucumber/2-Run/4.png" id="5_jv1ng"]
+
+[ext_resource type="Texture2D" uid="uid://c7m065ny7hb5t" path="res://Pirate Bomb/3-Enemy-Cucumber/2-Run/5.png" id="6_g1qh3"]
+
+[ext_resource type="Texture2D" uid="uid://kskpybvi6mh" path="res://Pirate Bomb/3-Enemy-Cucumber/2-Run/7.png" id="7_0wgt3"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/3-Enemy-Cucumber/2-Run/5.png" id="8_vqnx3"]
+
+[ext_resource type="Texture2D" uid="uid://5nspbi1co7h0" path="res://Pirate Bomb/3-Enemy-Cucumber/2-Run/8.png" id="9_fbewl"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/3-Enemy-Cucumber/2-Run/8.png" id="10_4bwj0"]
+
+[ext_resource type="Texture2D" uid="uid://c5tro7tucquo3" path="res://Pirate Bomb/3-Enemy-Cucumber/2-Run/10.png" id="11_slx8m"]
+
+[ext_resource type="Texture2D" uid="uid://0540a0rulhwn" path="res://Pirate Bomb/3-Enemy-Cucumber/2-Run/11.png" id="12_bqant"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/3-Enemy-Cucumber/2-Run/11.png" id="13_xgc6d"]
+
+[ext_resource type="Texture2D" uid="uid://bh4tl3tv4auco" path="res://Pirate Bomb/3-Enemy-Cucumber/7-Attack/1.png" id="14_x4751"]
+
+[ext_resource type="Texture2D" uid="uid://d1ipj2e5jp5ow" path="res://Pirate Bomb/3-Enemy-Cucumber/7-Attack/2.png" id="15_i6cxn"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/3-Enemy-Cucumber/7-Attack/2.png" id="16_l8d6w"]
+
+[ext_resource type="Texture2D" uid="uid://cwqgyd15d0ffr" path="res://Pirate Bomb/3-Enemy-Cucumber/7-Attack/4.png" id="17_87xyq"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/3-Enemy-Cucumber/7-Attack/4.png" id="18_nmalk"]
+
+[ext_resource type="Texture2D" uid="uid://bg5kfn8fv71qf" path="res://Pirate Bomb/3-Enemy-Cucumber/7-Attack/6.png" id="19_80tuu"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/3-Enemy-Cucumber/7-Attack/6.png" id="20_nqy7q"]
+
+[ext_resource type="Texture2D" uid="uid://edjsfst40plg" path="res://Pirate Bomb/3-Enemy-Cucumber/7-Attack/8.png" id="21_s8774"]
+
+[ext_resource type="Texture2D" uid="uid://bw3xl4asynnah" path="res://Pirate Bomb/3-Enemy-Cucumber/7-Attack/9.png" id="22_sd03o"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/3-Enemy-Cucumber/7-Attack/9.png" id="23_3m1dr"]
+
+[ext_resource type="Texture2D" uid="uid://b65x0cpjwgq2w" path="res://Pirate Bomb/3-Enemy-Cucumber/7-Attack/11.png" id="24_c3lj6"]
+
+[ext_resource type="Texture2D" uid="uid://bohciogc3t4ef" path="res://Pirate Bomb/3-Enemy-Cucumber/9-Hit/1.png" id="25_qrqqr"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/3-Enemy-Cucumber/9-Hit/1.png" id="26_4xc7a"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/3-Enemy-Cucumber/9-Hit/1.png" id="27_htf0w"]
+
+[ext_resource type="Texture2D" uid="uid://cg1d5hjjoyav6" path="res://Pirate Bomb/3-Enemy-Cucumber/9-Hit/4.png" id="28_nh75a"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/3-Enemy-Cucumber/9-Hit/4.png" id="29_q55m7"]
+
+[ext_resource type="Texture2D" uid="uid://bxvx6xo8qbeo" path="res://Pirate Bomb/3-Enemy-Cucumber/9-Hit/7.png" id="30_oqipd"]
+
+[ext_resource type="Texture2D" uid="uid://die1fmc8jggm4" path="res://Pirate Bomb/3-Enemy-Cucumber/9-Hit/8.png" id="31_gjoae"]
+
+[ext_resource type="Texture2D" uid="uid://3j1btxvr4l03" path="res://Pirate Bomb/3-Enemy-Cucumber/1-Idle/1.png" id="32_0butg"]
+
+[ext_resource type="Texture2D" uid="uid://uijpiv7oo562" path="res://Pirate Bomb/3-Enemy-Cucumber/1-Idle/31.png" id="33_ttrpc"]
+
+[ext_resource type="Texture2D" uid="uid://c3ifffebuq35f" path="res://Pirate Bomb/3-Enemy-Cucumber/1-Idle/35.png" id="34_17vf0"]
+
+[ext_resource type="Texture2D" uid="uid://coqdeg7ld41b0" path="res://Pirate Bomb/3-Enemy-Cucumber/11-Dead Ground/1.png" id="35_8s20k"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/3-Enemy-Cucumber/11-Dead Ground/1.png" id="36_eicv5"]
+
+[ext_resource type="Texture2D" uid="uid://d1h8ulym4rifw" path="res://Pirate Bomb/3-Enemy-Cucumber/11-Dead Ground/3.png" id="37_ent14"]
+
+[ext_resource type="Texture2D" uid="uid://dmt5qoh2xaya0" path="res://Pirate Bomb/3-Enemy-Cucumber/11-Dead Ground/4.png" id="38_nuduj"]
+
+[ext_resource type="Script" path="res://area_de_golpe.gd" id="golpe_comum"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8lpqh"]
+atlas = ExtResource("32_0butg")
+region = Rect2(0, 0, 64, 68)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ofbtd"]
+atlas = ExtResource("32_0butg")
+region = Rect2(0, 0, 64, 68)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nqu2c"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_d8o86")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_r8cg3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mk5b7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_jv1ng")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_g1qh3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_0wgt3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_vqnx3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_fbewl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4bwj0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_slx8m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_bqant")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_xgc6d")
+}],
+"loop": 1,
+"name": &"andar",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_x4751")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_i6cxn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_l8d6w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_87xyq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_nmalk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_80tuu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_nqy7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_s8774")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_sd03o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_3m1dr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_c3lj6")
+}],
+"loop": 1,
+"name": &"ataque",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_qrqqr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_4xc7a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_htf0w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_nh75a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_q55m7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_oqipd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_gjoae")
+}],
+"loop": 1,
+"name": &"dano",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8lpqh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ofbtd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ttrpc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_17vf0")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("35_8s20k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_eicv5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_ent14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_nuduj")
+}],
+"loop": 1,
+"name": &"morte",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ubuha"]
+size = Vector2(32.5, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_307jo"]
+size = Vector2(30, 24)
+
+[node name="inimigo2" type="CharacterBody2D" unique_id=299991680]
+collision_mask = 5
+collision_layer = 2
+script = ExtResource("1_nqu2c")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=106096902]
+position = Vector2(1, -30)
+sprite_frames = SubResource("SpriteFrames_nqu2c")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.7963697
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1201882075]
+show_behind_parent = true
+position = Vector2(1, 0)
+shape = SubResource("RectangleShape2D_ubuha")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=169290865]
+position = Vector2(23, -4)
+collision_layer = 0
+script = ExtResource("golpe_comum")
+centro_do_corpo = Vector2(0, -4)
+distancia_do_centro = 23.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=57116304]
+shape = SubResource("RectangleShape2D_307jo")
+disabled = true

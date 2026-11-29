@@ -1,0 +1,232 @@
+[gd_scene format=3 uid="uid://dcu08hclehlqf"]
+
+[ext_resource type="Script" uid="uid://co1pmoi1iym28" path="res://inimigo_3.gd" id="1_jwcct"]
+
+[ext_resource type="Texture2D" uid="uid://3o60n66nas4d" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/1.png" id="2_2wifv"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/2.png" id="3_j6er1"]
+
+[ext_resource type="Texture2D" uid="uid://cruv0tem8863t" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/2.png" id="4_1hn13"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/2.png" id="5_v0mxp"]
+
+[ext_resource type="Texture2D" uid="uid://whedi05ved31" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/12.png" id="6_w6k0v"]
+
+[ext_resource type="Texture2D" uid="uid://6u6uubotlb7y" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/5.png" id="7_kkg8l"]
+
+[ext_resource type="Texture2D" uid="uid://ctn10l502cb4c" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/6.png" id="8_mmnnl"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/6.png" id="9_0n7h3"]
+
+[ext_resource type="Texture2D" uid="uid://84li6dvmhkk3" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/8.png" id="10_r4fwb"]
+
+[ext_resource type="Texture2D" uid="uid://dplgmjeup1pvd" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/9.png" id="11_uqt33"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/9.png" id="12_ie4ye"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/9.png" id="13_xuyu1"]
+
+[ext_resource type="Texture2D" uid="uid://cr1kom3y2qru2" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/13.png" id="14_warn4"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/2-Run/13.png" id="15_llgh2"]
+
+[ext_resource type="Texture2D" uid="uid://de14vccwagneu" path="res://Pirate Bomb/5-Enemy-Captain/7-Attack/1.png" id="16_jcrrx"]
+
+[ext_resource type="Texture2D" uid="uid://oc4o0x35nwo6" path="res://Pirate Bomb/5-Enemy-Captain/7-Attack/3.png" id="17_gla6r"]
+
+[ext_resource type="Texture2D" uid="uid://cjuskv17s3dbd" path="res://Pirate Bomb/5-Enemy-Captain/7-Attack/2.png" id="18_dn8fp"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/7-Attack/3.png" id="19_mma5p"]
+
+[ext_resource type="Texture2D" uid="uid://bfy6dx1fssdvl" path="res://Pirate Bomb/5-Enemy-Captain/7-Attack/5.png" id="20_wn0tk"]
+
+[ext_resource type="Texture2D" uid="uid://dpp6kepiqgqk2" path="res://Pirate Bomb/5-Enemy-Captain/7-Attack/6.png" id="21_glvmy"]
+
+[ext_resource type="Texture2D" uid="uid://chiipv5a146g8" path="res://Pirate Bomb/5-Enemy-Captain/7-Attack/7.png" id="22_ptp0k"]
+
+[ext_resource type="Texture2D" uid="uid://choi0ccunud3p" path="res://Pirate Bomb/5-Enemy-Captain/9-Hit/1.png" id="23_83ry7"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/9-Hit/1.png" id="24_03lke"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/9-Hit/1.png" id="25_c4fim"]
+
+[ext_resource type="Texture2D" uid="uid://204fu27vn88h" path="res://Pirate Bomb/5-Enemy-Captain/9-Hit/4.png" id="26_if33q"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/9-Hit/4.png" id="27_pwovt"]
+
+[ext_resource type="Texture2D" uid="uid://c32a2euepkfiq" path="res://Pirate Bomb/5-Enemy-Captain/9-Hit/6.png" id="28_q1jwa"]
+
+[ext_resource type="Texture2D" uid="uid://bjxxndupiv18o" path="res://Pirate Bomb/5-Enemy-Captain/9-Hit/8.png" id="29_112th"]
+
+[ext_resource type="Texture2D" uid="uid://c3p0usom6y3bp" path="res://Pirate Bomb/5-Enemy-Captain/9-Hit/7.png" id="30_bc5xg"]
+
+[ext_resource type="Texture2D" uid="uid://b6x6as5874doe" path="res://Pirate Bomb/5-Enemy-Captain/1-Idle/10.png" id="31_yrxe1"]
+
+[ext_resource type="Texture2D" uid="uid://d4h61qm1ur2j" path="res://Pirate Bomb/5-Enemy-Captain/1-Idle/13.png" id="32_usgfq"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/10-Dead Hit/1.png" id="1_morte"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/10-Dead Hit/1.png" id="2_morte"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/10-Dead Hit/1.png" id="3_morte"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/10-Dead Hit/4.png" id="4_morte"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/10-Dead Hit/4.png" id="5_morte"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/5-Enemy-Captain/10-Dead Hit/6.png" id="6_morte"]
+
+[ext_resource type="Script" path="res://area_de_golpe.gd" id="golpe_comum"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2fabq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_2wifv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_j6er1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1hn13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_v0mxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_w6k0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_kkg8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mmnnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_0n7h3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_r4fwb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_uqt33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ie4ye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_xuyu1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_warn4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_llgh2")
+}],
+"loop": 1,
+"name": &"andar",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_jcrrx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_gla6r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_dn8fp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_mma5p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_wn0tk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_glvmy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ptp0k")
+}],
+"loop": 1,
+"name": &"atacar",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("23_83ry7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_03lke")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_c4fim")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_if33q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_pwovt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_q1jwa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_112th")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_bc5xg")
+}],
+"loop": 1,
+"name": &"dano",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("31_yrxe1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_usgfq")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("1_morte")}, {"duration": 1.0, "texture": ExtResource("2_morte")}, {"duration": 1.0, "texture": ExtResource("3_morte")}, {"duration": 1.0, "texture": ExtResource("4_morte")}, {"duration": 1.0, "texture": ExtResource("5_morte")}, {"duration": 1.0, "texture": ExtResource("6_morte")}],
+"loop": 1,
+"name": &"morte",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2fabq"]
+size = Vector2(36, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u8806"]
+size = Vector2(40, 28)
+
+[node name="inimigo3" type="CharacterBody2D" unique_id=1130913234]
+collision_mask = 5
+collision_layer = 2
+script = ExtResource("1_jwcct")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2018814656]
+position = Vector2(5, -30)
+sprite_frames = SubResource("SpriteFrames_2fabq")
+animation = &"andar"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1757725152]
+show_behind_parent = true
+shape = SubResource("RectangleShape2D_2fabq")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1888105268]
+position = Vector2(23, -4)
+collision_layer = 0
+script = ExtResource("golpe_comum")
+centro_do_corpo = Vector2(0, -4)
+distancia_do_centro = 23.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1384120704]
+shape = SubResource("RectangleShape2D_u8806")
+disabled = true

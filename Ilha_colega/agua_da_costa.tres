@@ -1,0 +1,20 @@
+[gd_resource type="TileSet" format=3 uid="uid://o31awm5uhbxh"]
+
+[ext_resource type="Texture2D" uid="uid://b1owd36dx8fln" path="res://Seasonal Tilesets/5 - Misc. universal tiles/Water_frames (16 x 32).png" id="agua"]
+
+[sub_resource type="TileSetAtlasSource" id="AtlasMar"]
+texture = ExtResource("agua")
+0:0/animation_columns = 2
+0:0/animation_speed = 2.0
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/0 = 0
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[resource]
+physics_layer_0/collision_layer = 4
+physics_layer_0/collision_mask = 0
+sources/0 = SubResource("AtlasMar")

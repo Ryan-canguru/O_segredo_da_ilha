@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://dpqfijnldhuux"]
+
+[ext_resource type="PackedScene" uid="uid://bcoa6jv7ol2yr" path="res://anne.tscn" id="1_6dsjy"]
+
+[ext_resource type="Texture2D" uid="uid://pgg5slpa8nq0" path="res://barco_pirata.png" id="2_1lkm3"]
+
+[ext_resource type="PackedScene" uid="uid://beyu0jfadelva" path="res://Ilha_colega/maparuina.tscn" id="2_jbymy"]
+
+[ext_resource type="Script" uid="uid://bvkv7g0l64q3g" path="res://volta_fase1.gd" id="3_5io7x"]
+
+[ext_resource type="PackedScene" uid="uid://gmrl7jb56blp" path="res://inimigo_2.tscn" id="4_1lkm3"]
+
+[ext_resource type="Script" uid="uid://74vfb86x4xc6" path="res://missao_ilha.gd" id="missao"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_urf38"]
+atlas = ExtResource("2_1lkm3")
+region = Rect2(334, 0, 167, 186)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jbymy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_urf38")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gefyy"]
+radius = 71.30919
+
+[node name="fase_4" type="Node2D" unique_id=1640714812]
+script = ExtResource("missao")
+
+[node name="Node2D" parent="." unique_id=535007152 instance=ExtResource("2_jbymy")]
+scale = Vector2(3, 3)
+
+[node name="anne" parent="." unique_id=558471284 instance=ExtResource("1_6dsjy")]
+position = Vector2(3400, 1434)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=802233553]
+position = Vector2(3534, 1248)
+sprite_frames = SubResource("SpriteFrames_jbymy")
+metadata/_edit_group_ = true
+
+[node name="Area2D" type="Area2D" parent="AnimatedSprite2D" unique_id=859448441]
+script = ExtResource("3_5io7x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D/Area2D" unique_id=790974482]
+position = Vector2(1, 11)
+shape = SubResource("CircleShape2D_gefyy")
+
+[node name="inimigo2" parent="." unique_id=299991680 instance=ExtResource("4_1lkm3")]
+position = Vector2(825, 411)
+
+[node name="inimigo3" parent="." unique_id=714844400 instance=ExtResource("4_1lkm3")]
+position = Vector2(2751, 1197)
+
+[node name="inimigo4" parent="." unique_id=1831570060 instance=ExtResource("4_1lkm3")]
+position = Vector2(2307, 720)
+
+[node name="inimigo7" parent="." unique_id=618611001 instance=ExtResource("4_1lkm3")]
+position = Vector2(1668, 1515)
+
+[node name="inimigo5" parent="." unique_id=1190410985 instance=ExtResource("4_1lkm3")]
+position = Vector2(1599, 531)
+
+[node name="inimigo6" parent="." unique_id=1505942606 instance=ExtResource("4_1lkm3")]
+position = Vector2(2181, 1056)
+
+[connection signal="body_entered" from="AnimatedSprite2D/Area2D" to="AnimatedSprite2D/Area2D" method="_on_body_entered"]

@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://3x3yvbyrbsvo"]
+
+[ext_resource type="PackedScene" uid="uid://bcoa6jv7ol2yr" path="res://anne.tscn" id="1_xe686"]
+
+[ext_resource type="Texture2D" uid="uid://pgg5slpa8nq0" path="res://barco_pirata.png" id="2_47a2j"]
+
+[ext_resource type="Script" uid="uid://bvkv7g0l64q3g" path="res://volta_fase1.gd" id="3_4823c"]
+
+[ext_resource type="Texture2D" uid="uid://dem2ecufwtk54" path="res://Mini FX, Items & UI/bausecreto.png" id="4_47a2j"]
+
+[ext_resource type="PackedScene" uid="uid://ntaaae472o2l" path="res://jogador.tscn" id="4_4823c"]
+
+[ext_resource type="PackedScene" path="res://Ilha_colega/mapatesouro.tscn" id="tesouro"]
+
+[ext_resource type="Script" path="res://missao_ilha.gd" id="missao"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_urf38"]
+atlas = ExtResource("2_47a2j")
+region = Rect2(334, 0, 167, 186)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iolds"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_urf38")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_u0tcw"]
+radius = 72.00694
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2fabq"]
+size = Vector2(920.703, 695.4914)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4823c"]
+atlas = ExtResource("4_47a2j")
+region = Rect2(0, 0, 1312, 1199)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2fabq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4823c")
+}],
+"loop": 1,
+"name": &"baú",
+"speed": 5.0
+}]
+
+[node name="fase_2" type="Node2D" unique_id=1835564123 node_paths=PackedStringArray("antonio", "bau", "inicio_da_pista")]
+script = ExtResource("missao")
+antonio = NodePath("Jogador")
+bau = NodePath("Bau")
+inicio_da_pista = NodePath("InicioDaPista")
+
+[node name="IlhaDoTesouro" parent="." instance=ExtResource("tesouro")]
+scale = Vector2(3, 3)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1026232195]
+position = Vector2(3618, 941)
+sprite_frames = SubResource("SpriteFrames_iolds")
+
+[node name="Area2D" type="Area2D" parent="AnimatedSprite2D" unique_id=1966846868]
+script = ExtResource("3_4823c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D/Area2D" unique_id=124755193]
+position = Vector2(1, 11)
+shape = SubResource("CircleShape2D_u0tcw")
+
+[node name="InicioDaPista" type="Marker2D" parent="."]
+position = Vector2(3312, 888)
+
+[node name="Bau" type="CharacterBody2D" parent="." unique_id=2018572875]
+visible = false
+collision_layer = 0
+collision_mask = 0
+position = Vector2(2544, 816)
+scale = Vector2(0.06516771, 0.06901595)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bau" unique_id=1360260091]
+position = Vector2(0, 28.97876)
+shape = SubResource("RectangleShape2D_2fabq")
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="Bau" unique_id=1355872180]
+sprite_frames = SubResource("SpriteFrames_2fabq")
+animation = &"baú"
+
+[node name="Jogador" parent="." unique_id=939651203 instance=ExtResource("4_4823c")]
+position = Vector2(3424, 871)
+
+[node name="anne" parent="." unique_id=558471284 instance=ExtResource("1_xe686")]
+position = Vector2(3456, 974)
+
+[connection signal="body_entered" from="AnimatedSprite2D/Area2D" to="AnimatedSprite2D/Area2D" method="_on_body_entered"]

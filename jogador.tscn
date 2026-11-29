@@ -1,0 +1,159 @@
+[gd_scene format=3 uid="uid://ntaaae472o2l"]
+
+[ext_resource type="Script" uid="uid://djasssym2ysju" path="res://jogador.gd" id="1_yuxfx"]
+
+[ext_resource type="Texture2D" uid="uid://brhcdq2x6ksrg" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="2_cax3v"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="3_x3qyd"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="4_b6bn0"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="5_veydy"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="6_mehej"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="7_i86dr"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="8_pahrx"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="9_q314t"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="10_3ync6"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="11_1vhrr"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="12_t7cmq"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="13_huwyd"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="14_lnli0"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="15_omdyl"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/1.png" id="16_4mvw6"]
+
+[ext_resource type="Texture2D" uid="uid://b6tx77vmv6m1m" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/16.png" id="17_vri71"]
+
+[ext_resource type="Texture2D" uid="uid://c6wu571i833pt" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/17.png" id="18_tu3w6"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/17.png" id="19_oj074"]
+
+[ext_resource type="Texture2D" uid="uid://cttvobao0g0xh" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/19.png" id="20_06gle"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/19.png" id="21_awme4"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/19.png" id="22_078v1"]
+
+[ext_resource type="Texture2D" uid="uid://cgbt3uppwxt6e" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/22.png" id="23_o5emw"]
+
+[ext_resource type="Texture2D" uid="uid://bsa647y8b0os1" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/23.png" id="24_gia00"]
+
+[ext_resource type="Texture2D" uid="uid://xhaepw5ueq85" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/24.png" id="25_v2f1h"]
+
+[ext_resource type="Texture2D" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/24.png" id="26_lwshw"]
+
+[ext_resource type="Texture2D" uid="uid://pwri46khk54w" path="res://Pirate Bomb/1-Player-Bomb Guy/1-Idle/26.png" id="27_d7dvk"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2fabq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_cax3v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_x3qyd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_b6bn0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_veydy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_mehej")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_i86dr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_pahrx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_q314t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_3ync6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_1vhrr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_t7cmq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_huwyd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_lnli0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_omdyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_4mvw6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_vri71")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_tu3w6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_oj074")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_06gle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_awme4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_078v1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_o5emw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_gia00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_v2f1h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_lwshw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_d7dvk")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 14.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4823c"]
+size = Vector2(51, 70)
+
+[node name="Jogador" type="CharacterBody2D" unique_id=939651203]
+script = ExtResource("1_yuxfx")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1018785942]
+texture_filter = 1
+position = Vector2(-2, -30)
+sprite_frames = SubResource("SpriteFrames_2fabq")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1353324439]
+show_behind_parent = true
+position = Vector2(-3.5, -24)
+shape = SubResource("RectangleShape2D_4823c")
